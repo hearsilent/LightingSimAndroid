@@ -2,6 +2,11 @@
 
 An Android implementation of a lightweight "fake flashlight" / spotlight effect using OpenGL ES shaders. This project brings the beautiful lighting simulation from [radiofun/LightingSim](https://github.com/radiofun/LightingSim) to Android.
 
+
+https://github.com/user-attachments/assets/c536edfa-ad19-4676-950e-ddb7276b48f6
+
+
+
 ## Features
 
 This Android port implements the same stunning visual effects as the original SwiftUI version:
